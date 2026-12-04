@@ -1,0 +1,596 @@
+{
+	"version": 1,
+	"pages": [
+		{
+			"id": "p1",
+			"name": "Fluxograma",
+			"shapes": [
+				{
+					"id": "smx98wjqyoy3k",
+					"kind": "terminal",
+					"w": 140,
+					"h": 50,
+					"text": "Início",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": -50,
+					"y": 20
+				},
+				{
+					"id": "smx98wnwiqzyw",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Login",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -55,
+					"y": 160
+				},
+				{
+					"id": "smx98ytzrus1t",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "\nPossui login?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -55,
+					"y": 290
+				},
+				{
+					"id": "smx98zvaolrz6",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Entrar no sistema",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -55,
+					"y": 450
+				},
+				{
+					"id": "smx991f2aufc3",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Fazer cadastro",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 170,
+					"y": 305
+				},
+				{
+					"id": "smx998gnjzn35",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Gerenciar tutor",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -60,
+					"y": 570
+				},
+				{
+					"id": "smx998ziyjgcq",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Tutor cadastrado?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -60,
+					"y": 690
+				},
+				{
+					"id": "smx999eopp9fr",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Cadastrar tutor",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 170,
+					"y": 705
+				},
+				{
+					"id": "smx999zqxjqv8",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Pet cadastrado?",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -60,
+					"y": 850
+				},
+				{
+					"id": "smx99akpdt3cn",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Cadastrar pet",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 240,
+					"y": 900
+				},
+				{
+					"id": "smx99exhx60t2",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Informações sincronizadas com o tutor?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -60,
+					"y": 990
+				},
+				{
+					"id": "smx99g48cla7b",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Sincronizar",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 170,
+					"y": 1005
+				},
+				{
+					"id": "smx99hajf0m4t",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Verificar agendamentos",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -60,
+					"y": 1150
+				},
+				{
+					"id": "smx99ki08dsnr",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Possui agendamentos?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -60,
+					"y": 1290
+				},
+				{
+					"id": "smx99ksg79bhu",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Cadastrar agendamento",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 190,
+					"y": 1305
+				},
+				{
+					"id": "smx99p2g45juz",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Possui horários disponiveis?",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -60,
+					"y": 1450
+				},
+				{
+					"id": "smx99q9yrx5ct",
+					"kind": "decision",
+					"w": 150,
+					"h": 100,
+					"text": "Realizar agendamento",
+					"fill": "#FFF6DB",
+					"stroke": "#B7791F",
+					"x": -60,
+					"y": 1620
+				},
+				{
+					"id": "smx99qlflt5fe",
+					"kind": "terminal",
+					"w": 140,
+					"h": 50,
+					"text": "Fim",
+					"fill": "#E3F6E8",
+					"stroke": "#2F855A",
+					"x": -55,
+					"y": 1780
+				},
+				{
+					"id": "smx99rq9u30c0",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Só pra seta chegar até o fim",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": -340,
+					"y": 1600
+				},
+				{
+					"id": "smx99ss9m6dom",
+					"kind": "process",
+					"w": 150,
+					"h": 70,
+					"text": "Só pra seta chegar até o fim",
+					"fill": "#E8F1FB",
+					"stroke": "#2B6CB0",
+					"x": 190,
+					"y": 1635
+				}
+			],
+			"links": [
+				{
+					"id": "lmx98ww9nd8pl",
+					"from": "smx98wjqyoy3k",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98wnwiqzyw",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx98yvgvkkw6",
+					"from": "smx98wnwiqzyw",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98ytzrus1t",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9904r9qumj",
+					"from": "smx98ytzrus1t",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98zvaolrz6",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx9926rdkanh",
+					"from": "smx98ytzrus1t",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx991f2aufc3",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx994hl84bfp",
+					"from": "smx991f2aufc3",
+					"fromSide": "top",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx98wnwiqzyw",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx998g5k2p1s",
+					"from": "smx98zvaolrz6",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx998gnjzn35",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9991aow8sn",
+					"from": "smx998gnjzn35",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx998ziyjgcq",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx999fhljo4k",
+					"from": "smx998ziyjgcq",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx999eopp9fr",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx999sm2o1em",
+					"from": "smx999eopp9fr",
+					"fromSide": "top",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx998gnjzn35",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99ag7sjjyx",
+					"from": "smx998ziyjgcq",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx999zqxjqv8",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99ajpkzayz",
+					"from": "smx999zqxjqv8",
+					"fromSide": "auto",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99akpdt3cn",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx99b3vep8kd",
+					"from": "smx99akpdt3cn",
+					"fromSide": "top",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx999zqxjqv8",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99ez9o9oiw",
+					"from": "smx999zqxjqv8",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99exhx60t2",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx99g9nfkfss",
+					"from": "smx99exhx60t2",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99g48cla7b",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx99hegs0o1c",
+					"from": "smx99exhx60t2",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99hajf0m4t",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx99hgi4dhxp",
+					"from": "smx99g48cla7b",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99hajf0m4t",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99kk0o2f68",
+					"from": "smx99hajf0m4t",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99ki08dsnr",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99kt9z7uif",
+					"from": "smx99ki08dsnr",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99ksg79bhu",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx99p42e2qhc",
+					"from": "smx99ki08dsnr",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99p2g45juz",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx99qha3gjpz",
+					"from": "smx99p2g45juz",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99q9yrx5ct",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx99qq4s4x1o",
+					"from": "smx99q9yrx5ct",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99qlflt5fe",
+					"toSide": "auto",
+					"text": "Sim"
+				},
+				{
+					"id": "lmx99r4rv2llt",
+					"from": "smx99ksg79bhu",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99p2g45juz",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99rr1e6gi0",
+					"from": "smx99p2g45juz",
+					"fromSide": "left",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99rq9u30c0",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx99s34i44vh",
+					"from": "smx99rq9u30c0",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99qlflt5fe",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99suej609c",
+					"from": "smx99q9yrx5ct",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99ss9m6dom",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx99svwrgiyy",
+					"from": "smx99ss9m6dom",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx99qlflt5fe",
+					"toSide": "auto"
+				}
+			]
+		},
+		{
+			"id": "pmx9a1kz142p4",
+			"name": "Diagrama",
+			"shapes": [
+				{
+					"id": "smx9a1s90k5ww",
+					"kind": "table",
+					"w": 220,
+					"title": "Veterinario",
+					"rows": "id_veterinario  INT PK\nnome VARCHAR(100)\nemail VARCHAR(150)\nsenha_hash VARCHAR(255)\ncidade_id INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 1190,
+					"y": -80
+				},
+				{
+					"id": "smx9ab2cs35wu",
+					"kind": "table",
+					"w": 220,
+					"title": "Tutor",
+					"rows": "id_tutor INT PK\nnome VARCHAR(100)\ncpf VARCHAR(14)\ntelefone VARCHAR(20)\nemail VARCHAR(255)\n",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 1510,
+					"y": -80
+				},
+				{
+					"id": "smx9ae8px8xdd",
+					"kind": "table",
+					"w": 220,
+					"title": "Agendamento",
+					"rows": "id_agendamento INT PK\ndata_consulta DATE\nhora_consulta TIME\nemail VARCHAR(150)\nid_pet INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 1190,
+					"y": 180
+				},
+				{
+					"id": "smx9ah96asuu4",
+					"kind": "table",
+					"w": 220,
+					"title": "Pet",
+					"rows": "id_pet INT PK\nnome VARCHAR(100)\nespecie VARCHAR(50)\nraca VARCHAR(50)\ndata_nascimeto DATE\nid_tutor INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": 1510,
+					"y": 180
+				}
+			],
+			"links": [
+				{
+					"id": "lmx9ak6k2e8s5",
+					"from": "smx9ae8px8xdd",
+					"fromSide": "right",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9ah96asuu4",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9an1wpa8bj",
+					"from": "smx9ab2cs35wu",
+					"fromSide": "bottom",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9ah96asuu4",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9ap8u2080l",
+					"from": "smx9a1s90k5ww",
+					"fromSide": "bottom",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx9ae8px8xdd",
+					"toSide": "auto"
+				}
+			]
+		}
+	]
+}
